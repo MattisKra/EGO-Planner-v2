@@ -4,12 +4,12 @@
 namespace ego_planner
 {
 
-  void EGOReplanFSM::init(ros::NodeHandle &nh)
+  void EGOReplanFSM::init(ros::NodeHandle &nh, bool waitForTraj)
   {
     exec_state_ = FSM_EXEC_STATE::INIT;
     have_target_ = false;
     have_odom_ = false;
-    have_recv_pre_agent_ = false;
+    have_recv_pre_agent_ = !waitForTraj;
     flag_escape_emergency_ = true;
     mandatory_stop_ = false;
 

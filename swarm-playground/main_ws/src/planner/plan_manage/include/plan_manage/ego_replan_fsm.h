@@ -33,7 +33,7 @@ namespace ego_planner
     EGOReplanFSM() {}
     ~EGOReplanFSM() {}
 
-    void init(ros::NodeHandle &nh);
+    void init(ros::NodeHandle &nh, bool waitForTraj = true);
 
     EIGEN_MAKE_ALIGNED_OPERATOR_NEW
 
